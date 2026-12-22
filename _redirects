@@ -1,0 +1,14 @@
+# Permanent canonical redirects for the Ukrainian version only
+/uk /uk/ 301
+/uk/index /uk/ 301
+/uk/index.html /uk/ 301
+/uk/audit.html /uk/audit 301
+/uk/promotion.html /uk/promotion 301
+/uk/texts.html /uk/texts 301
+/uk/sites.html /uk/sites 301
+/uk/geo.html /uk/geo 301
+/uk/portfolio.html /uk/portfolio 301
+/uk/contact.html /uk/contact 301
+/uk/privacy.html /uk/privacy 301
+/uk/terms.html /uk/terms 301
+/uk/refund.html /uk/refund 301
