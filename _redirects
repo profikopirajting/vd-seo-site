@@ -1,4 +1,4 @@
-# Permanent canonical redirects for both language versions
+# Permanent canonical redirects for all language versions
 /uk /uk/ 301
 /uk/index /uk/ 301
 /uk/index.html /uk/ 301
@@ -40,3 +40,24 @@
 /ru/blog/geo-visibility-measurement.html /ru/blog/geo-visibility-measurement 301
 /uk/blog/topical-authority.html /uk/blog/topical-authority 301
 /ru/blog/topical-authority.html /ru/blog/topical-authority 301
+
+/en /en/ 301
+/en/index /en/ 301
+/en/index.html /en/ 301
+/en/audit.html /en/audit 301
+/en/promotion.html /en/promotion 301
+/en/texts.html /en/texts 301
+/en/sites.html /en/sites 301
+/en/geo.html /en/geo 301
+/en/portfolio.html /en/portfolio 301
+/en/contact.html /en/contact 301
+/en/privacy.html /en/privacy 301
+/en/terms.html /en/terms 301
+/en/refund.html /en/refund 301
+/en/about.html /en/about 301
+/en/blog /en/blog/ 301
+/en/blog/index /en/blog/ 301
+/en/blog/index.html /en/blog/ 301
+/en/blog/seo-audit-checklist.html /en/blog/seo-audit-checklist 301
+/en/blog/geo-visibility-measurement.html /en/blog/geo-visibility-measurement 301
+/en/blog/topical-authority.html /en/blog/topical-authority 301
